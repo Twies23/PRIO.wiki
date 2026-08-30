@@ -5,4 +5,5 @@
 - [Spec Page Template](Spec-Page-Template)
 
 **Specs**
+- [Elemental Shaman](Elemental-Shaman)
 <!-- Add each documented spec page below -->

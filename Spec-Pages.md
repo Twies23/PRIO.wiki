@@ -6,7 +6,7 @@ One page per supported spec. Each follows the **[Spec Page Template](Spec-Page-T
 
 ## Documented specs
 
-- _(none yet)_
+- **[Elemental Shaman](Elemental-Shaman)** — spec 262 · Farseer · 12.1 · tuned defaults
 
 ## Planned / in progress
 

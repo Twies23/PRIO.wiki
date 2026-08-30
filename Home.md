@@ -13,7 +13,7 @@ This wiki is the reference for how PRIO works and how each supported spec is set
 
 > Fill this list in as spec pages are written. Each entry links to that spec's page.
 
-- _(none documented yet — see the [template](Spec-Page-Template) to add one)_
+- **[Elemental Shaman](Elemental-Shaman)** — spec 262, Farseer, 12.1. Tuned defaults (ST / Cleave / AoE).
 
 ## About PRIO
 
