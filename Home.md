@@ -1,1 +1,32 @@
-Welcome to the PRIO wiki!
+# PRIO Wiki
+
+**PRIO** is a configurable, Mekili-style priority-helper addon for World of Warcraft. It reads what the game will let it read, predicts what it can't, and shows you the next recommended action for your spec based on editable priority lists.
+
+This wiki is the reference for how PRIO works and how each supported spec is set up.
+
+## Start here
+
+- **[Spec Pages](Spec-Pages)** — one page per supported spec, describing its rotation, tracked buffs/resources, and how PRIO models it.
+- **[Spec Page Template](Spec-Page-Template)** — the template every new spec page should follow. Copy it when documenting a spec.
+
+## Supported specs
+
+> Fill this list in as spec pages are written. Each entry links to that spec's page.
+
+- _(none documented yet — see the [template](Spec-Page-Template) to add one)_
+
+## About PRIO
+
+PRIO is a personal-scope tool built around an editable priority engine. Priority lists are data, not hardcoded logic, so a spec's behavior can be tuned without touching the engine.
+
+Key ideas:
+
+- **Readable vs. predicted signals** — some game state (combo points, charges, certain proc glows) can be read directly; secret-value state (many buff stacks/durations in 12.1) must be *predicted* by counting casts. Each spec page spells out which is which.
+- **Priority lists** — ordered condition→action lists, editable in the options UI.
+- **Per-spec tuning** — each spec ships default lists that can be overridden.
+
+## Contributing to this wiki
+
+- One page per spec. Name it after the spec (e.g. `Elemental-Shaman`).
+- Base every new spec page on the **[Spec Page Template](Spec-Page-Template)** so pages stay consistent.
+- Add the new page to the **Supported specs** list above and to the sidebar.
