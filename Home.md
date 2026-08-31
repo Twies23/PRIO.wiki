@@ -13,6 +13,7 @@ This wiki is the reference for how PRIO works and how each supported spec is set
 
 > Fill this list in as spec pages are written. Each entry links to that spec's page.
 
+- **[Arms Warrior](Arms-Warrior)** — spec 71, Slayer / Colossus, 12.1. Tuned defaults (Slayer; Colossus parked).
 - **[Elemental Shaman](Elemental-Shaman)** — spec 262, Farseer, 12.1. Tuned defaults (ST / Cleave / AoE).
 - **[Outlaw Rogue](Outlaw-Rogue)** — spec 260, Trickster / Fatebound, 12.1. Tuned defaults (Trickster).
 - **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. In progress — lists not yet performance-tuned.

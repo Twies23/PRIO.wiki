@@ -5,6 +5,7 @@
 - [Spec Page Template](Spec-Page-Template)
 
 **Specs**
+- [Arms Warrior](Arms-Warrior)
 - [Elemental Shaman](Elemental-Shaman)
 - [Outlaw Rogue](Outlaw-Rogue)
 - [Windwalker Monk](Windwalker-Monk)
