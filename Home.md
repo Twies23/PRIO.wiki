@@ -11,12 +11,20 @@ This wiki is the reference for how PRIO works and how each supported spec is set
 
 ## Supported specs
 
-> Fill this list in as spec pages are written. Each entry links to that spec's page.
+Specs are grouped by how finished they are. **Fully done** ships tuned, performance-validated defaults; **in refinement** has complete structure and correct-order lists that aren't performance-tuned yet (and, for the newer specs, spell IDs still to verify in-game).
+
+### ✅ Fully done — tuned defaults
 
 - **[Arms Warrior](Arms-Warrior)** — spec 71, Slayer / Colossus, 12.1. Tuned defaults (Slayer; Colossus parked).
 - **[Elemental Shaman](Elemental-Shaman)** — spec 262, Farseer, 12.1. Tuned defaults (ST / Cleave / AoE).
 - **[Outlaw Rogue](Outlaw-Rogue)** — spec 260, Trickster / Fatebound, 12.1. Tuned defaults (Trickster).
-- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. In progress — lists not yet performance-tuned.
+
+### 🔧 In refinement / development / optimizing
+
+- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Hero-split lists in; not yet performance-tuned.
+- **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254, Sentinel / Dark Ranger, 12.1. Structure complete; spell IDs to verify, not tuned.
+- **[Beast Mastery Hunter](Beast-Mastery-Hunter)** — spec 253, Pack Leader / Dark Ranger, 12.1. Midnight ability changes in; spell IDs to verify, not tuned.
+- **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480, Void-Scarred / Annihilator, 12.1. Early scaffold; spec/spell IDs to verify.
 
 ## About PRIO
 
