@@ -6,4 +6,5 @@
 
 **Specs**
 - [Elemental Shaman](Elemental-Shaman)
+- [Outlaw Rogue](Outlaw-Rogue)
 <!-- Add each documented spec page below -->
