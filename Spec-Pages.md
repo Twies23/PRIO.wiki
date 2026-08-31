@@ -8,6 +8,7 @@ One page per supported spec. Each follows the **[Spec Page Template](Spec-Page-T
 
 - **[Elemental Shaman](Elemental-Shaman)** — spec 262 · Farseer · 12.1 · tuned defaults
 - **[Outlaw Rogue](Outlaw-Rogue)** — spec 260 · Trickster / Fatebound · 12.1 · tuned defaults (Trickster)
+- **[Windwalker Monk](Windwalker-Monk)** — spec 269 · Shado-Pan / Conduit of the Celestials · 12.1 · tuned defaults (both hero trees)
 
 ## Planned / in progress
 
