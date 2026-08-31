@@ -15,7 +15,7 @@ This wiki is the reference for how PRIO works and how each supported spec is set
 
 - **[Elemental Shaman](Elemental-Shaman)** — spec 262, Farseer, 12.1. Tuned defaults (ST / Cleave / AoE).
 - **[Outlaw Rogue](Outlaw-Rogue)** — spec 260, Trickster / Fatebound, 12.1. Tuned defaults (Trickster).
-- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Tuned defaults (both hero trees).
+- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. In progress — lists not yet performance-tuned.
 
 ## About PRIO
 

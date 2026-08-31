@@ -1,13 +1,15 @@
 # Windwalker Monk (Monk)
 
-> Melee Chi builder/spender with the Combo Strikes mastery — PRIO ships tuned default lists for **both** hero trees (Shado-Pan and Conduit of the Celestials), ST + Cleave/AoE, on patch 12.1 (Midnight). Chi reads clean; Energy, charges, buff durations and cooldown timers are secret and modeled.
+> Melee Chi builder/spender with the Combo Strikes mastery — PRIO ships default lists for **both** hero trees (Shado-Pan and Conduit of the Celestials), ST + Cleave/AoE, on patch 12.1 (Midnight). Chi reads clean; Energy, charges, buff durations and cooldown timers are secret and modeled.
+
+> ⚠️ **Work in progress — not well tuned yet.** The engine plumbing (hero detection, secret-safe reads, Chi/Energy/charge/duration/cooldown prediction) is solid and tested, but the **priority lists themselves are still being iterated and have not been performance-validated** against a sim or logs. Expect rough edges in ordering and thresholds. Treat the current defaults as a starting point to edit, not a finished rotation.
 
 | | |
 |---|---|
 | **Spec ID** | `269` |
-| **Hero tree(s)** | Shado-Pan (tuned) · Conduit of the Celestials (tuned) |
+| **Hero tree(s)** | Shado-Pan · Conduit of the Celestials |
 | **Game version** | 12.1 (Midnight) |
-| **Support level** | Tuned defaults (both hero trees) |
+| **Support level** | **In progress** — lists being iterated, not yet performance-tuned |
 | **Modes** | Single-target (1) · Cleave (2+) · AoE (3+) |
 
 ## Overview
@@ -20,8 +22,8 @@ Windwalker is a hard case for a secret-value patch: **Chi is a discrete point re
 
 PRIO auto-detects the hero tree and serves that tree's list. Detection uses a **strict talent check on Invoke Xuen (`123904`)** — a Conduit-of-the-Celestials ability Shado-Pan doesn't have. The check is strict (spellbook/talent only) so it can't flip mid-combat just because Xuen became tracked or was summoned.
 
-- **Shado-Pan (tuned)** — Zenith-centric. Two lists: single-target, and a shared cleave/AoE list. Zenith opens a window that makes Chi spenders cheaper and Blackout Kick free.
-- **Conduit of the Celestials (tuned)** — Invoke Xuen / Celestial Conduit / Heart of the Jade Serpent centric. Two lists: single-target, and a shared cleave/AoE list. Whirling Dragon Punch and Strike of the Windlord hold for the Xuen window; Fists of Fury dumps before Heart of the Jade Serpent falls off.
+- **Shado-Pan** — Zenith-centric. Two lists: single-target, and a shared cleave/AoE list. Zenith opens a window that makes Chi spenders cheaper and Blackout Kick free.
+- **Conduit of the Celestials** — Invoke Xuen / Celestial Conduit / Heart of the Jade Serpent centric. Two lists: single-target, and a shared cleave/AoE list. Whirling Dragon Punch and Strike of the Windlord hold for the Xuen window; Fists of Fury dumps before Heart of the Jade Serpent falls off.
 
 Talents the priority (and the Chi/Energy model) adapt to, all self-gating so they're inert unless specced:
 
@@ -134,6 +136,7 @@ Cleave (2+) and AoE (3+) share one list per hero. Both start with the burst/wind
 
 ## Known limitations & open questions
 
+- **Lists are not performance-tuned yet** — ordering and thresholds are hand-iterated from Icy Veins guidance and in-game feel, not validated against a sim or logs. The *engine* reads/predicts state correctly; the *rotation* still needs refinement. This is the headline caveat.
 - **Energy is fully secret** (in and out of combat) — the dead-reckoned estimate can drift briefly on haste procs, but re-anchors to the usable-flag checkpoints and to each cast. The `Energy near cap` boolean (threshold 100/150) is the practical avoid-cap signal.
 - **Blackout Kick! / Dance of Chi-Ji stack counts are unreadable** — the lists spend on presence aggressively instead of at exactly 2 stacks.
 - **Fists of Fury Chi pooling** — because FoF's cooldown is dynamically reduced by Heart of the Jade Serpent, PRIO can't reliably pool Chi *ahead* of it; on an Obsidian Spiral build the aggressive Blackout Kick! generation covers this.
