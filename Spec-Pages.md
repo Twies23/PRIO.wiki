@@ -16,7 +16,7 @@ Performance-validated default lists; safe to use as-is.
 
 Structure and correct-order lists are in place, but they aren't performance-tuned yet — and the newer specs still have spell IDs to verify in-game (`/prio spells`).
 
-- **[Windwalker Monk](Windwalker-Monk)** — spec 269 · Shado-Pan / Conduit of the Celestials · 12.1 · hero-split lists in, not yet tuned
+- **[Windwalker Monk](Windwalker-Monk)** — spec 269 · Shado-Pan / Conduit of the Celestials · 12.1 · tuned (Shado-Pan hand-iterated, Conduit log-validated), ST + AoE
 - **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254 · Sentinel / Dark Ranger · 12.1 · structure complete, IDs to verify
 - **[Beast Mastery Hunter](Beast-Mastery-Hunter)** — spec 253 · Pack Leader / Dark Ranger · 12.1 · Midnight changes in, IDs to verify
 - **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480 · Void-Scarred / Annihilator · 12.1 · early scaffold, IDs to verify

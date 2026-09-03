@@ -21,7 +21,7 @@ Specs are grouped by how finished they are. **Fully done** ships tuned, performa
 
 ### 🔧 In refinement / development / optimizing
 
-- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Hero-split lists in; not yet performance-tuned.
+- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Tuned: Shado-Pan hand-iterated, Conduit log-validated (ST + AoE).
 - **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254, Sentinel / Dark Ranger, 12.1. Structure complete; spell IDs to verify, not tuned.
 - **[Beast Mastery Hunter](Beast-Mastery-Hunter)** — spec 253, Pack Leader / Dark Ranger, 12.1. Midnight ability changes in; spell IDs to verify, not tuned.
 - **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480, Void-Scarred / Annihilator, 12.1. Early scaffold; spec/spell IDs to verify.
