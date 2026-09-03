@@ -18,12 +18,12 @@ Specs are grouped by how finished they are. **Fully done** ships tuned, performa
 - **[Arms Warrior](Arms-Warrior)** — spec 71, Slayer / Colossus, 12.1. Tuned defaults (Slayer; Colossus parked).
 - **[Elemental Shaman](Elemental-Shaman)** — spec 262, Farseer, 12.1. Tuned defaults (ST / Cleave / AoE).
 - **[Outlaw Rogue](Outlaw-Rogue)** — spec 260, Trickster / Fatebound, 12.1. Tuned defaults (Trickster).
+- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Tuned (Shado-Pan hand-iterated, Conduit log-validated), ST + AoE.
+- **[Beast Mastery Hunter](Beast-Mastery-Hunter)** — spec 253, Pack Leader / Dark Ranger, 12.1. Tuned defaults (Pack Leader), ST + Cleave/AoE.
 
 ### 🔧 In refinement / development / optimizing
 
-- **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Tuned: Shado-Pan hand-iterated, Conduit log-validated (ST + AoE).
 - **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254, Sentinel / Dark Ranger, 12.1. Structure complete; spell IDs to verify, not tuned.
-- **[Beast Mastery Hunter](Beast-Mastery-Hunter)** — spec 253, Pack Leader / Dark Ranger, 12.1. Midnight ability changes in; spell IDs to verify, not tuned.
 - **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480, Void-Scarred / Annihilator, 12.1. Early scaffold; spec/spell IDs to verify.
 
 ## About PRIO

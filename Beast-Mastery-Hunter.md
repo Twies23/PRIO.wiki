@@ -1,13 +1,13 @@
 # Beast Mastery Hunter (Hunter)
 
-> Ranged pet DPS — supported with all-inclusive default lists for ST and Cleave/AoE covering both **Pack Leader** and **Dark Ranger** on patch 12.1 (Midnight). **In refinement:** structure and Midnight ability changes are in, but the lists aren't performance-tuned and several spell IDs are best-guess pending an in-game `/prio spells` verification.
+> Ranged pet DPS — tuned default lists for ST and Cleave/AoE covering both **Pack Leader** (the tuned default) and **Dark Ranger** on patch 12.1 (Midnight). Midnight ability changes are baked in and spell IDs are verified against the live client.
 
 | | |
 |---|---|
 | **Spec ID** | `253` |
 | **Hero tree(s)** | Pack Leader / Dark Ranger (one merged list per mode, filtered by `IsKnown`) |
 | **Game version** | 12.1 (Midnight) |
-| **Support level** | In refinement (structure complete, not yet tuned) |
+| **Support level** | **Tuned** — Pack Leader default (Dark Ranger supported) |
 | **Modes** | Single-target (1), Cleave / AoE (2+) |
 
 ## Overview
@@ -82,8 +82,8 @@ Wild Thrash is AoE-only and never appears here.
 ## Known limitations & open questions
 
 - **Frenzy is unreadable (pet buff).** The keep-Frenzy-up line fails open and leans on Barbed Shot charge cadence instead of a real uptime read. If Frenzy ever drops in practice, the fix is behavioral (cast Barbed on cooldown), not a PRIO read.
-- **Spell IDs are best-guess** and need an in-game `/prio spells` pass — especially **Wild Thrash (`1264359`)** and **Beast Cleave (`268877`)**, which are new/changed in Midnight.
-- **Not performance-tuned.** Sensible order, not a validated APL; no Focus thresholds or buff-stack/remaining comparisons (all secret-valued).
+- **Spell IDs are verified against the live client.** The Midnight-changed abilities — **Wild Thrash (`1264359`)** and **Beast Cleave (`268877`)** — should be tracked in your Cooldown Manager (first-run Setup prompts this).
+- **Coarse secret-value gates.** Focus and buff stacks/remaining aren't readable in combat, so the lists gate on booleans (cooldown-ready, charges, tracked-aura presence, glows) rather than Focus-deficit or stack thresholds — the tuning is built around what reads.
 - **Beast Cleave presence depends on user setup** — track it in the Cooldown Manager (first-run Setup prompts this). With the untracked-buff rule, the `Beast Cleave down` line **fails** until you track the buff, so AoE won't fire Wild Thrash to refresh it if it's untracked.
 - **Reset-to-default per mode** is required to pick up newly-shipped defaults.
 
