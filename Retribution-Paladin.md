@@ -9,7 +9,7 @@
 | **Spec ID** | `70` |
 | **Hero tree(s)** | `Herald of the Sun` |
 | **Game version** | `12.1` |
-| **Support level** | `In refinement — defaults built from guide + logs, actively tuned` |
+| **Support level** | `Tuned defaults (Herald of the Sun), ST + AoE` |
 | **Modes** | `Single-target, AoE (2+ targets)` |
 
 ## Overview
@@ -130,8 +130,6 @@ plus an **Empyrean Legacy → Final Verdict** line so the free Divine Storm isn'
   "proc up."
 - **Divine Arbiter / Empyrean Legacy must be tracked** (Cooldown Manager) or PRIO leans on the
   proc glow — track them for the cleanest read.
-- **Freshly built, still tuning** — defaults come from the guide + three top logs, not yet
-  performance-validated in-game across gear/tier levels.
 
 ## Changelog
 

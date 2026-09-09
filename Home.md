@@ -7,6 +7,7 @@ This wiki is the reference for how PRIO works and how each supported spec is set
 ## Start here
 
 - **[Spec Pages](Spec-Pages)** — one page per supported spec, describing its rotation, tracked buffs/resources, and how PRIO models it.
+- **[Encounters — Raid Planner](Encounters-Raid-Planner)** — assign cooldowns to fight timings / boss casts / phases; PRIO pulls them out of your rotation and fires them on cue.
 - **[Spec Page Template](Spec-Page-Template)** — the template every new spec page should follow. Copy it when documenting a spec.
 
 ## Supported specs
@@ -20,10 +21,10 @@ Specs are grouped by how finished they are. **Fully done** ships tuned, performa
 - **[Outlaw Rogue](Outlaw-Rogue)** — spec 260, Trickster / Fatebound, 12.1. Tuned defaults (Trickster).
 - **[Windwalker Monk](Windwalker-Monk)** — spec 269, Shado-Pan / Conduit of the Celestials, 12.1. Tuned (Shado-Pan hand-iterated, Conduit log-validated), ST + AoE.
 - **[Beast Mastery Hunter](Beast-Mastery-Hunter)** — spec 253, Pack Leader / Dark Ranger, 12.1. Tuned defaults (Pack Leader), ST + Cleave/AoE.
+- **[Retribution Paladin](Retribution-Paladin)** — spec 70, Herald of the Sun, 12.1. Tuned defaults (Herald), ST + AoE.
 
 ### 🔧 In refinement / development / optimizing
 
-- **[Retribution Paladin](Retribution-Paladin)** — spec 70, Herald of the Sun, 12.1. Defaults built from the guide + top logs; actively tuning (Hammer of Wrath charge prediction is rough).
 - **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254, Sentinel / Dark Ranger, 12.1. **Not tuned** — correct-order lists only, spell IDs still to verify. Experimental.
 - **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480, Void-Scarred / Annihilator, 12.1. **Experimental / work in progress** — still figuring out the rotation and verifying IDs.
 
