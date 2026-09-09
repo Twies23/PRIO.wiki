@@ -24,8 +24,8 @@ Specs are grouped by how finished they are. **Fully done** ships tuned, performa
 ### 🔧 In refinement / development / optimizing
 
 - **[Retribution Paladin](Retribution-Paladin)** — spec 70, Herald of the Sun, 12.1. Defaults built from the guide + top logs; actively tuning (Hammer of Wrath charge prediction is rough).
-- **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254, Sentinel / Dark Ranger, 12.1. Structure complete; spell IDs to verify, not tuned.
-- **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480, Void-Scarred / Annihilator, 12.1. Early scaffold; spec/spell IDs to verify.
+- **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254, Sentinel / Dark Ranger, 12.1. **Not tuned** — correct-order lists only, spell IDs still to verify. Experimental.
+- **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480, Void-Scarred / Annihilator, 12.1. **Experimental / work in progress** — still figuring out the rotation and verifying IDs.
 
 ## About PRIO
 
