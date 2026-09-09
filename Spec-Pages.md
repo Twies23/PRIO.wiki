@@ -18,5 +18,6 @@ Performance-validated default lists; safe to use as-is.
 
 Structure and correct-order lists are in place, but they aren't performance-tuned yet — and the newer specs still have spell IDs to verify in-game (`/prio spells`).
 
+- **[Retribution Paladin](Retribution-Paladin)** — spec 70 · Herald of the Sun · 12.1 · defaults from guide + logs, actively tuning (Hammer of Wrath prediction rough)
 - **[Marksmanship Hunter](Marksmanship-Hunter)** — spec 254 · Sentinel / Dark Ranger · 12.1 · structure complete, IDs to verify
 - **[Devourer Demon Hunter](Devourer-Demon-Hunter)** — spec 1480 · Void-Scarred / Annihilator · 12.1 · early scaffold, IDs to verify

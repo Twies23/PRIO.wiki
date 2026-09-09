@@ -118,7 +118,7 @@ AoE (2+ enemies) is the same core with two Blade Flurry lines inserted right aft
 
 ## Known limitations & open questions
 
-- **Roll the Bones tier is unreadable in combat** — PRIO only knows stage-1-vs-2+ (from combo-point timing), not Triple Threat vs Jackpot vs Double Trouble. Keep It Rolling is therefore an advisory nudge, not an auto-cast. (Your Cooldown Manager bar *does* show the exact roll by name — read it there.)
+- **Roll the Bones tier is read from a self-owned native aura frame.** As of `0.9.9`, PRIO reads the *real* roll (Blizzard drives an `AuraContainer`'s visibility; PRIO never reads the secret tier value) rather than inferring stage-1-vs-2+ from combo-point timing. When you roll a **Triple Threat or Jackpot** and **Keep It Rolling** is ready, a roll-keeper prompt masks the primary so you extend it, then clears itself — exact, and it no longer over-nudges on Double Trouble. Works with or without a Cooldown Manager setup. Toggle: **Roll-keeper prompt** (`showRollKeeper`, on by default).
 - **Opportunity count and Supercharged CP are predicted** from your own casts — accurate as long as PRIO sees every relevant cast, resynced each pull. Can drift on missed/queued casts.
 - **Fatebound is not separately tuned** — it shares Trickster's lists (with the self-gating Deal Fate line). Real Fatebound defaults are pending in-game rework.
 - **Setup dependency** — the tracked auras (Roll the Bones, Blade Flurry, Adrenaline Rush) and the glow-driving Pistol Shot must be added to your Cooldown Manager or PRIO can't read them in combat. The first-run Setup checklist (auto-derived) prompts exactly what's needed.
@@ -126,6 +126,7 @@ AoE (2+ enemies) is the same core with two Blade Flurry lines inserted right aft
 
 ## Changelog
 
+- `0.9.9` — Keep It Rolling roll-keeper prompt: reads the **real** roll via a self-owned native `AuraContainer` and masks the primary exactly on a Triple Threat / Jackpot (no longer an inference-based advisory; no longer over-nudges on Double Trouble). Toggle `showRollKeeper`.
 - `0.4.11` — Finalized Trickster default ST/AoE lists; Loaded Dice / Flawless Form aura ID fixes.
 - `0.4.10` — Shipped the tuned default lists for both hero trees; Deal Fate line (`454419`).
 - `0.4.9` — Supercharged Combo Points counter + conditions; `=` operator; Stealth ability + Stealthed condition.
